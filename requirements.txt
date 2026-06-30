@@ -1,0 +1,11 @@
+# commit_analyser.py v4.0
+# pip install -r requirements.txt
+
+requests>=2.31.0    # GitHub REST API calls
+rich>=13.7.0        # Terminal UI — tables, panels, progress bars
+openpyxl>=3.1.0     # Excel .xlsx export (direct write — pandas no longer needed)
+
+# Token (one of):
+#   export GITHUB_TOKEN=ghp_...   ← recommended
+#   export GH_TOKEN=ghp_...
+#   gh auth login                 ← fallback (brew install gh)
